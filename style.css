@@ -1,0 +1,25 @@
+.container{
+    background-color: black;
+    height: 100%;
+    width: 100%;
+}
+
+
+.grid_top {
+    display: grid;
+
+    grid-template-areas: "small1 medium1 medium2" "small2 medium1 medium2";
+
+    grid-template-rows: repeat(2, 1f);
+    grid-template-columns: repeat(3, 1f);
+
+    .picture_small1 {
+        background-color: green;
+        grid-area: "small1";
+    }
+
+    .picture_medium {
+        background-color: rgb(232, 124, 46);
+        grid-row: span 2;
+    }
+}
