@@ -10,16 +10,61 @@
 
     grid-template-areas: "small1 medium1 medium2" "small2 medium1 medium2";
 
-    grid-template-rows: repeat(2, 1f);
-    grid-template-columns: repeat(3, 1f);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
 
     .picture_small1 {
         background-color: green;
-        grid-area: "small1";
+        grid-area: small1;
     }
 
-    .picture_medium {
-        background-color: rgb(232, 124, 46);
-        grid-row: span 2;
+    .picture_small2 {
+        background-color: rgb(0, 26, 128);
+        grid-area: small2;
     }
+
+    .picture_medium1 {
+        background-color: rgb(232, 124, 46);
+        grid-area: medium1;
+    }
+
+    .picture_medium2 {
+        background-color: rgb(232, 46, 99);
+        grid-area: medium2;
+    }
+}
+
+.grid_bottom {
+    display: grid;
+
+    grid-template-areas: "picture1 middle middle_top" "picture1 middle picture2" "middle_bottom middle picture2";
+
+    grid-template-rows: 1fr 70px 1fr;
+    grid-template-columns: 1fr 1.5fr 1fr;
+
+
+    .picture_large {
+        background-color: gray;
+        grid-row-start: middle-start;
+        grid-row-end: middle-end;
+
+        grid-column: span 3;
+        grid-row: 1;
+    }
+
+    .picture_1 {
+        background-color: rgb(63, 38, 255);
+        grid-area: picture1;
+        z-index: 2;
+    }
+
+    .picture_2 {
+        background-color: rgb(38, 255, 89);
+        grid-area: picture2;
+        z-index: 2;
+    }
+
+    
+
+    
 }
